@@ -120,7 +120,9 @@ export default function ControlPanel({ polygon, onAnalyze, onClear, isLoading, e
                 </svg>
                 <p className="text-[#8b949e] text-xs leading-relaxed">
                   Click the <strong className="text-[#c9d1d9]">polygon tool</strong> on
-                  the top-left of the map, then click to place points. Double-click to finish.
+                  the top-left of the map, then click to place as many points as you need.
+                  Click the <strong className="text-[#c9d1d9]">first point</strong> again or
+                  double-click to finish.
                 </p>
               </div>
             </div>

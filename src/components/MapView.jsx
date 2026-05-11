@@ -37,8 +37,12 @@ function DrawingLayer({ onPolygonDrawn, onPolygonCleared, featureGroupRef }) {
       position: 'topleft',
       draw: {
         polygon: {
-          allowIntersection: false,
+          // allowIntersection must be TRUE — setting it to false causes
+          // Leaflet.Draw to auto-complete the polygon after 3 points
+          // We handle validation on the backend instead
+          allowIntersection: true,
           showArea: true,
+          metric: true,
           shapeOptions: {
             color: '#22c55e',
             fillColor: '#22c55e',
